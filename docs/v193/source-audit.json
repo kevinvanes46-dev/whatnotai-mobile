@@ -1,12 +1,12 @@
 {
   "schema": 186,
   "source": "CARDMARKET_PUBLIC_GUIDE",
-  "generatedAt": "2026-12-24T12:36:00.732Z",
-  "catalogCreatedAt": "2026-12-24T10:35:22.000Z",
-  "priceGuideCreatedAt": "2026-12-24T01:42:10.000Z",
-  "matchedSourceProducts": 68600,
-  "withOrdinaryTrend": 65509,
-  "withReverseHoloTrend": 29753,
+  "generatedAt": "2026-12-25T12:22:15.854Z",
+  "catalogCreatedAt": "2026-12-25T08:08:37.000Z",
+  "priceGuideCreatedAt": "2026-12-25T01:46:47.000Z",
+  "matchedSourceProducts": 68614,
+  "withOrdinaryTrend": 65524,
+  "withReverseHoloTrend": 29758,
   "approvedExpansionSourceCoverage": [
     {
       "tcgdexSetId": "base1",
